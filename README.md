@@ -58,3 +58,9 @@ An end-to-end quantitative finance and AI project designed to analyze Indian sto
 ## Disclaimer
 
 This project is developed for educational and quantitative research purposes. Predictions are uncertain and are not guaranteed investment returns or personalized financial advice.
+
+### Agentic AI Development Update — 31 December 2026
+
+- ML Prediction Agent implementation prepared.
+- Original model and feature pipeline integration pending.
+- Next milestone: Risk Analysis Agent.
